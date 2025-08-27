@@ -45,7 +45,7 @@ NRDIS (4/21/1975); LHD (2/15/1985)
 {|
 | '''Town/City:''' Medford
 |-
-| '''Place:''' Medford Square
+| '''Place:''' Medford Square [[Category:Medford Square]]
 |-
 | '''Address:''' 31 Grandview Avenue
 |-
@@ -54,7 +54,7 @@ NRDIS (4/21/1975); LHD (2/15/1985)
 | '''Uses:''' '''Present: Two-family Residential'''
 |-
 |
-<blockquote>'''Original: Single-family Residential'''
+<blockquote>'''Original: Single-family Residential [[Category:Single-family Residential]]'''
 </blockquote>
 |-
 | '''Date of''' '''Construction:''' 1889-1898
@@ -76,7 +76,7 @@ NRDIS (4/21/1975); LHD (2/15/1985)
 </blockquote>
 |-
 |
-<blockquote>'''Roof: Asphalt shingle'''
+<blockquote>'''Roof: Asphalt [[Category:Roof:Asphalt]] shingle'''
 </blockquote>
 |-
 | '''Outbuildings/Secondary Structures:''' None
@@ -89,7 +89,7 @@ NRDIS (4/21/1975); LHD (2/15/1985)
 |-
 | '''Acreage:''' 0.12 A
 |-
-| '''Setting: In a densely-settled residential neighborhood with other houses of a similar age, most done in the Queene Anne [[Category:Shingle Style/Queen Anne]] or Colonial Revival styles.'''
+| '''Setting: In a densely-settled residential neighborhood with other houses of a similar age, most done in the Queene Anne [[Category:Shingle Style/Queen Anne]] or Colonial Revival [[Category:Colonial Revival]] styles.'''
 |}
 
  Recommended for listing in the National Register of Historic Places.
@@ -124,7 +124,7 @@ NRDIS (4/21/1975); LHD (2/15/1985)
 
 ''By 1909 Albert W. Ellis had moved into the house with his family. The change in ownership was likely precipitated by the death of Nicholas White in 1907. Around the time of White’s death, the Ellis House was split off from the larger White parcel, along with the second Queene Anne [[Category:Shingle Style/Queen Anne]] house to the south at 27 Grandview Avenue (MDF.286). Ellis is listed in the 1910 census at the address with his wife Alma, three daughters, and a son. The Ellis family is listed in census returns at the address through 1940, although by 1930 the Ellis children had moved out and Mr. and Mrs. Ellis were living in the house alone. Ellis (1871-1944) was an advertising agent and principal of his own firm with an office in Boston. He was fairly prominent in the field of advertising, having been a founder of the American Association of Advertising Agencies and a charter member of the National Outdoor Advertising Bureau. Ellis was also deeply involved in a number of genealogical societies and other social organizations, including the Massachusetts Society of the Order of the Founders and Patriots of America, the Massachusetts Society of the Sons of the American Revolution, the Society of the War of 1812, the Medford Historical Society, the Omar Kayyam Club and the Chili Club.''<ref>''Boston Daily Globe'', Apr. 14, 1944, p. 28</ref> ''In 1951, N. Stanley Ellis, acting as executor for his mother Alma’s estate, sold the property. The house passed through another set of owners before the current owners, Frederick A. Bucchi and his wife Michelina, purchased the property in 1964. Although built as a single-family, the Ellis House currently houses two-families.''
 
-''The Albert W. Ellis House is part of the Hillside Avenue Historic District, which was listed in the National Register of Historic Places on April 21, 1975 and which was made a local historic district on February 15, 1985.''
+''The Albert W. Ellis House is part of the Hillside Avenue Historic District [[Category:Hillside Avenue Historic District]], which was listed in the National Register of Historic Places on April 21, 1975 and which was made a local historic district on February 15, 1985.''
 
 ''John Nolan, builder''
 

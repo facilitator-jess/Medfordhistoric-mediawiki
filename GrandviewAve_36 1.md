@@ -45,7 +45,7 @@ NRDIS (4/21/1975); Local Historic District (2/15/1985)
 {|
 | '''Town/City:''' Medford
 |-
-| '''Place:''' ''(neighborhood or village)'': Medford Square
+| '''Place:''' ''(neighborhood or village)'': Medford Square [[Category:Medford Square]]
 |-
 | '''Address:''' 36 Grandview Avenue
 |-

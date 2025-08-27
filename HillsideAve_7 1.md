@@ -45,7 +45,7 @@ NRDIS (4/21/1975); LHD (2/15/1985)
 {|
 | '''Town/City:''' Medford
 |-
-| '''Place:''' Medford Square
+| '''Place:''' Medford Square [[Category:Medford Square]]
 |-
 | '''Address:''' 7 Hillside Ave.
 |-
@@ -54,14 +54,14 @@ NRDIS (4/21/1975); LHD (2/15/1985)
 | '''Uses:''' '''Present: Multi-family Residential'''
 |-
 |
-<blockquote>'''Original: Single-family Residential'''
+<blockquote>'''Original: Single-family Residential [[Category:Single-family Residential]]'''
 </blockquote>
 |-
 | '''Date of''' '''Construction:''' 1892-1897
 |-
 | '''Source:''' Maps
 |-
-| '''Style/Form:''' Colonial Revival
+| '''Style/Form:''' Colonial Revival [[Category:Colonial Revival]]
 |-
 | '''Architect/Builder:''' Edmund Kingsbury, architect
 |-
@@ -76,7 +76,7 @@ NRDIS (4/21/1975); LHD (2/15/1985)
 </blockquote>
 |-
 |
-<blockquote>'''Roof: Asphalt shingle'''
+<blockquote>'''Roof: Asphalt [[Category:Roof:Asphalt]] shingle'''
 </blockquote>
 |-
 | '''Outbuildings/Secondary Structures:''' One-car garage
@@ -89,7 +89,7 @@ NRDIS (4/21/1975); LHD (2/15/1985)
 |-
 | '''Acreage:''' 0.16 A
 |-
-| '''Setting: At the entrance of a residential neighborhood of single-family houses of similar age designed in the Queene Anne [[Category:Shingle Style/Queen Anne]] and Colonial Revival styles. Neighborhood is built on a steep hill, providing views of Medford and Boston.'''
+| '''Setting: At the entrance of a residential neighborhood of single-family houses of similar age designed in the Queene Anne [[Category:Shingle Style/Queen Anne]] and Colonial Revival [[Category:Colonial Revival]] styles. Neighborhood is built on a steep hill, providing views of Medford and Boston.'''
 |}
 
  Recommended for listing in the National Register of Historic Places.
@@ -102,7 +102,7 @@ NRDIS (4/21/1975); LHD (2/15/1985)
 
 ''Describe architectural features. Evaluate the characteristics of this building in terms of other buildings within the community.''
 
-''The Fred M. Lamson House is a commodious two-and-a-half story, double-pile, hipped-roof Colonial Revival style house built, like its neighbors, in the last decade of the 19<sup>th</sup> century. The house is three bays wide with a center entry that is sheltered by an original single-story, shed-roofed enclosed porch. A wide pediment that covers the middle-third of the porch highlights the location of the main entrance. The large square volume of the building is expanded by polygonal bays on the left side of the façade and a two-story bay on the rear pile of the south elevation. The house is extended to the east by a large two-story flat-roofed rear ell. Maps show that this ell was added between 1903 and 1910. An at-grade secondary side entrance is located on the north elevation, with a polygonal bay window above it between stories, indicating a hallway or stairs between the two rooms on that side. There are three dormers on the house: a single gabled dormer centered on both the north and south side-facing roof slopes, and a larger hipped roof dormer with three windows on the east, rear face of the roof. Other features include a Palladian window and wall gable centered on the second floor of the main façade. The windows on the house are modern replacement one-over-one sash, with modern casement windows used in a few places. The house has a visible cut stone foundation, is covered in painted wood clapboards, and has an asphalt shingle roof.''
+''The Fred M. Lamson House is a commodious two-and-a-half story, double-pile, hipped-roof Colonial Revival [[Category:Colonial Revival]] style house built, like its neighbors, in the last decade of the 19<sup>th</sup> century. The house is three bays wide with a center entry that is sheltered by an original single-story, shed-roofed enclosed porch. A wide pediment that covers the middle-third of the porch highlights the location of the main entrance. The large square volume of the building is expanded by polygonal bays on the left side of the façade and a two-story bay on the rear pile of the south elevation. The house is extended to the east by a large two-story flat-roofed rear ell. Maps show that this ell was added between 1903 and 1910. An at-grade secondary side entrance is located on the north elevation, with a polygonal bay window above it between stories, indicating a hallway or stairs between the two rooms on that side. There are three dormers on the house: a single gabled dormer centered on both the north and south side-facing roof slopes, and a larger hipped roof dormer with three windows on the east, rear face of the roof. Other features include a Palladian window and wall gable centered on the second floor of the main façade. The windows on the house are modern replacement one-over-one sash, with modern casement windows used in a few places. The house has a visible cut stone foundation, is covered in painted wood clapboards, and has an asphalt shingle roof.''
 
 ''At the rear of the Lamson House, fronting onto Grandview Avenue, is a small, flat roofed, one-car garage constructed of concrete block with a brick façade. The main façade is given a bit of architectural embellishment through a stepped parapet wall over the opening. This outbuilding is not depicted on the 1936 Sanborn Atlas, indicating it is a more recent addition.''
 
@@ -122,7 +122,7 @@ NRDIS (4/21/1975); LHD (2/15/1985)
 
 ''Edmund W. Kingsbury, Kingsbury and Richardson, Architects''
 
-''Edmund Winchester Kingsbury (12 September 1862 – 1931) is listed as the architect on the 1975 inventory form for the Hillside Avenue Historic District. Born in Boston, Kingsbury graduated from the Architectural Department of the Massachusetts Institute of Technology in Boston in May, 1883.''<ref>Information on Kingsbury from Hotchkiss’ ''Winchester Notes'', pg. 141.</ref> ''He formed a partnership with Walter Pearce Richardson, a fellow M.I.T. graduate, in 1889. The firm maintained offices at 43 West Street in Boston. A period source notes: “They make a specialty of designs for fine dwelling houses…and the services of the firm are in constant request throughout New England.”''<ref>''Boston and Bostonians'' (American Publishing and Engraving Co., 1894) p. 185.</ref> ''A second attribution of Kingsbury and Richardson in the Hillside LHD is 31 Hillside Avenue (MDF.385). The firm also designed several houses in Brookline; one for Charles B. Appleton in Brookline, as well as the Nickerson-Alexander House (BKL.703) and the Davis-Macomber House (BKL.704).''<ref>''American Architect and Architecture, Vols. 51-54'' (The American Architect, 1896) p. vii.</ref> ''In Cambridge the firm designed buildings at 6 Buckingham Place, 270 Mt. Auburn Street and 16 Traill Street.''<ref>Harvard/Radcliffe Online Historical Reverence Shelf, “Index of Personal and Building Names,” web site.</ref> ''Kingsbury was also considered an accomplished watercolorist. A review of an exhibition of 50 works held at the gallery of Charles E. Cobb in 1898 reported:'' “among them some very excellent bits of landscape, and some fine effects in sea scenes, painted from Mount Desert, Jamaica, Florida, Italy and also from Framingham where Kingsbury lives. His ‘Old Spanish Steps Jamaica’ was especially admired.”<ref>''Technology Review, Vol. 13'' (Assoc. of Alumni and Alumni of the Massachusetts Institute of Technology, 1899) p. 417.</ref> ''He married Helen Ovington of Brooklyn, New York on May 15, 1894. The couple lived in Framingham and had two children, Theodore Ovington Kingsbury and Elizabeth Winchester Kingsbury.''
+''Edmund Winchester Kingsbury (12 September 1862 – 1931) is listed as the architect on the 1975 inventory form for the Hillside Avenue Historic District [[Category:Hillside Avenue Historic District]]. Born in Boston, Kingsbury graduated from the Architectural Department of the Massachusetts Institute of Technology in Boston in May, 1883.''<ref>Information on Kingsbury from Hotchkiss’ ''Winchester Notes'', pg. 141.</ref> ''He formed a partnership with Walter Pearce Richardson, a fellow M.I.T. graduate, in 1889. The firm maintained offices at 43 West Street in Boston. A period source notes: “They make a specialty of designs for fine dwelling houses…and the services of the firm are in constant request throughout New England.”''<ref>''Boston and Bostonians'' (American Publishing and Engraving Co., 1894) p. 185.</ref> ''A second attribution of Kingsbury and Richardson in the Hillside LHD is 31 Hillside Avenue (MDF.385). The firm also designed several houses in Brookline; one for Charles B. Appleton in Brookline, as well as the Nickerson-Alexander House (BKL.703) and the Davis-Macomber House (BKL.704).''<ref>''American Architect and Architecture, Vols. 51-54'' (The American Architect, 1896) p. vii.</ref> ''In Cambridge the firm designed buildings at 6 Buckingham Place, 270 Mt. Auburn Street and 16 Traill Street.''<ref>Harvard/Radcliffe Online Historical Reverence Shelf, “Index of Personal and Building Names,” web site.</ref> ''Kingsbury was also considered an accomplished watercolorist. A review of an exhibition of 50 works held at the gallery of Charles E. Cobb in 1898 reported:'' “among them some very excellent bits of landscape, and some fine effects in sea scenes, painted from Mount Desert, Jamaica, Florida, Italy and also from Framingham where Kingsbury lives. His ‘Old Spanish Steps Jamaica’ was especially admired.”<ref>''Technology Review, Vol. 13'' (Assoc. of Alumni and Alumni of the Massachusetts Institute of Technology, 1899) p. 417.</ref> ''He married Helen Ovington of Brooklyn, New York on May 15, 1894. The couple lived in Framingham and had two children, Theodore Ovington Kingsbury and Elizabeth Winchester Kingsbury.''
 
 '''BIBLIOGRAPHY and/or REFERENCES'''
 
@@ -150,7 +150,7 @@ Sanborn Atlases, 1892, 1897, 1903, 1910, 1936.
 
 ''<span class="underline">Unpublished Sources</span>''
 
-''Herzan, J. and B. Pfeiffer. “MDF.M – Hillside Avenue Historic District,” Massachusetts Historical Commission Area Inventory Form. For the City of Medford, May, 1975.''
+''Herzan, J. and B. Pfeiffer. “MDF.M – Hillside Avenue Historic District [[Category:Hillside Avenue Historic District]],” Massachusetts Historical Commission Area Inventory Form. For the City of Medford, May, 1975.''
 
 ''Middlesex South Registry of Deeds Plan Book 63, Plan 26''
 

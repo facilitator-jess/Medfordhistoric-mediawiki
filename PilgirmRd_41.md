@@ -45,16 +45,16 @@ LHD 2002
 {|
 | '''Town/City:''' Medford
 |-
-| '''Place:''' Medford Square
+| '''Place:''' Medford Square [[Category:Medford Square]]
 |-
 | '''Address:''' 41 Pilgrim Road
 |-
 | '''Historic Name:''' Vittorio Forcellati House
 |-
-| '''Uses:''' '''Present: Single-family Residential'''
+| '''Uses:''' '''Present: Single-family Residential [[Category:Single-family Residential]]'''
 |-
 |
-<blockquote>'''Original: Single-family Residential'''
+<blockquote>'''Original: Single-family Residential [[Category:Single-family Residential]]'''
 </blockquote>
 |-
 | '''Date of''' '''Construction:''' 1989
@@ -76,7 +76,7 @@ LHD 2002
 </blockquote>
 |-
 |
-<blockquote>'''Roof: Asphalt shingle'''
+<blockquote>'''Roof: Asphalt [[Category:Roof:Asphalt]] shingle'''
 </blockquote>
 |-
 | '''Outbuildings/Secondary Structures:''' None
@@ -89,7 +89,7 @@ LHD 2002
 |-
 | '''Acreage:''' 0.19 A
 |-
-| '''Setting: In a densely-settled residential neighborhood developed during the 1920s and 1930s. Most neighboring houses are smaller Colonial Revival and Tudor single-family houses.'''
+| '''Setting: In a densely-settled residential neighborhood developed during the 1920s and 1930s. Most neighboring houses are smaller Colonial Revival [[Category:Colonial Revival]] and Tudor single-family houses.'''
 |}
 
  Recommended for listing in the National Register of Historic Places.
@@ -102,7 +102,7 @@ LHD 2002
 
 ''Describe architectural features. Evaluate the characteristics of this building in terms of other buildings within the community.''
 
-''The Vittorio Forcellait House is typical of the late 20<sup>th</sup> century Colonial Revival style houses that have been built in suburbs throughout Massachusetts. It is a two-story side-gable Garrison Colonial building, with its second story projecting slightly over the first, also known as a ‘jetty.’ The plan appears to be double-pile with rooms on either side of a center entry, as evidenced in the five-bay-wide façade with a center doorway. Extending from the west gable end is a single-story side-gable wing with a garage in the basement. The wing appears to be a single room, possibly an additional living room. The garage is a single-bay, two-car garage. An open porch capped by a shallow hipped roof covers the main entry. Paired Tuscan-order columns support the porch. The main entry door is a traditional six-panel door framed by half-height sidelights. The one-over-one sash windows have false muntins to give the appearance of six-over-six sash, and are framed by shutters.''
+''The Vittorio Forcellait House is typical of the late 20<sup>th</sup> century Colonial Revival [[Category:Colonial Revival]] style houses that have been built in suburbs throughout Massachusetts. It is a two-story side-gable Garrison Colonial building, with its second story projecting slightly over the first, also known as a ‘jetty.’ The plan appears to be double-pile with rooms on either side of a center entry, as evidenced in the five-bay-wide façade with a center doorway. Extending from the west gable end is a single-story side-gable wing with a garage in the basement. The wing appears to be a single room, possibly an additional living room. The garage is a single-bay, two-car garage. An open porch capped by a shallow hipped roof covers the main entry. Paired Tuscan-order columns support the porch. The main entry door is a traditional six-panel door framed by half-height sidelights. The one-over-one sash windows have false muntins to give the appearance of six-over-six sash, and are framed by shutters.''
 
 ''The Forcellati House sits on a cul-de-sac at the end of Pilgrim Road, facing north. The house is elevated above the street slightly, as evidenced by the garage in the basement level and the long set of brick stairs leading up to the main entry. The lot is open, and the rear is fenced in.''
 
@@ -116,7 +116,7 @@ In 1984, the group sold their shares in the undeveloped Lot B to Frank J. and Ch
 
 The Scuderis brought in a partner to sell this lot, and possibly to build the house. In 1989 they sold the lot to Pilgrim Realty Trust; the trustees were Charlotte A. Scuderi and Joseph J. Maggiore Jr., who had just purchased 39 Pilgrim Road from the Scuderis. The following year the trust sold the lot to Vittorio and Erminia Forcellati. The Forcellatis created a trust for their property in 1997, with Vittorio as the trustee.
 
-''Even though it was recently constructed, the Vittorio Forcellati House is part of the Hillside Avenue Historic District because it was built on land included in the district. The district was listed in the National Register of Historic Places on April 21, 1975 and was made a local historic district on February 15, 1985. This property was included in the expansion of the Hillside LHD in 2002.''
+''Even though it was recently constructed, the Vittorio Forcellati House is part of the Hillside Avenue Historic District [[Category:Hillside Avenue Historic District]] because it was built on land included in the district. The district was listed in the National Register of Historic Places on April 21, 1975 and was made a local historic district on February 15, 1985. This property was included in the expansion of the Hillside LHD in 2002.''
 
 '''BIBLIOGRAPHY and/or REFERENCES'''
 

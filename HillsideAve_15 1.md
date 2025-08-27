@@ -45,7 +45,7 @@ NRDIS (4/21/1975); LHD (2/15/1985)
 {|
 | '''Town/City:''' Medford
 |-
-| '''Place:''' Medford Square
+| '''Place:''' Medford Square [[Category:Medford Square]]
 |-
 | '''Address:''' 15 Hillside Avenue
 |-
@@ -54,7 +54,7 @@ NRDIS (4/21/1975); LHD (2/15/1985)
 | '''Uses:''' '''Present: Multi-family Residential'''
 |-
 |
-<blockquote>'''Original: Single-family Residential'''
+<blockquote>'''Original: Single-family Residential [[Category:Single-family Residential]]'''
 </blockquote>
 |-
 | '''Date of''' '''Construction:''' 1890-1893
@@ -76,7 +76,7 @@ NRDIS (4/21/1975); LHD (2/15/1985)
 </blockquote>
 |-
 |
-<blockquote>'''Roof: Asphalt shingle'''
+<blockquote>'''Roof: Asphalt [[Category:Roof:Asphalt]] shingle'''
 </blockquote>
 |-
 | '''Outbuildings/Secondary Structures:''' None
@@ -89,7 +89,7 @@ NRDIS (4/21/1975); LHD (2/15/1985)
 |-
 | '''Acreage:''' 0.16 A
 |-
-| '''Setting: In a neighborhood with houses of a similar age, most in the Queene Anne [[Category:Shingle Style/Queen Anne]] or Colonial Revival style. Lots are very small, from one-tenth to one-quarter of an acre. The hillside location provides views into Medford and Boston.'''
+| '''Setting: In a neighborhood with houses of a similar age, most in the Queene Anne [[Category:Shingle Style/Queen Anne]] or Colonial Revival [[Category:Colonial Revival]] style. Lots are very small, from one-tenth to one-quarter of an acre. The hillside location provides views into Medford and Boston.'''
 |}
 
  Recommended for listing in the National Register of Historic Places.
@@ -146,7 +146,7 @@ Cleveland, Edmund Janes and Horace Gillette Cleveland. ''The Genealogy of the Cl
 
 ''<span class="underline">Unpublished Sources</span>''
 
-''Herzan, J. and B. R. Pfeiffer. “MDF.M – Hillside Avenue Historic District,” Massachusetts Historical Commission Area Inventory Form. For the City of Medford, May, 1975.''
+''Herzan, J. and B. R. Pfeiffer. “MDF.M – Hillside Avenue Historic District [[Category:Hillside Avenue Historic District]],” Massachusetts Historical Commission Area Inventory Form. For the City of Medford, May, 1975.''
 
 ''Middlesex South Registry of Deeds Plan Book 63, Plan 26''
 

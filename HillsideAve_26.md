@@ -43,7 +43,7 @@ NRDIS (4/21/1975); LHD (2/15/1985)
 {|
 | '''Town/City:''' Medford
 |-
-| '''Place:''' ''(neighborhood or village)'': Medford Square
+| '''Place:''' ''(neighborhood or village)'': Medford Square [[Category:Medford Square]]
 |-
 | '''Address:''' 26 Hillside Avenue
 |-
@@ -104,7 +104,7 @@ NRDIS (4/21/1975); LHD (2/15/1985)
 
 ''Although what was originally most likely shingle sheathing is currently obscured behind a recent vinyl siding application, the house retains its original sash in a wide array of forms and configurations. Standard eight-over-two and six-over-two double-hung sash is interspersed by a wide variety of sizes and light patterns. The most elaborate windows, consisting of four-part Palladian, or Venetian arrangements, are located at the attic level of the gambrels in the front and left elevations. Equally elaborate one-part sash made up of lights arranged in elaborate round, half-round, diamond and rectangular patterns light what appears to be the hall, where they flank a fireplace, and the stair landing in the right elevation. Exaggeratedly tall chimneys protrude from the forward pile of the left elevation and the intersection of the roof ridge.''
 
-''The house is sited on a minimal suburban lot within a planned subdivision dating largely to the 1890s. The function and history of the gabled building located directly behind the main house remains ambiguous. Although displaying the appearance of an elaborate carriage house, it had been converted to exclusively residential use by 1897, according its depiction on period Sanborn atlases. This structure will therefore be documented in a separate MHC Inventory Form. A detached, two-bay, hip-roofed, clapboarded garage is located directly behind the main house toward the right rear corner of the lot. The area, which currently forms a Local Historic District, was documented in an MHC Area Inventory Form during the mid-1970s (MDF.M). The area abuts the Institutional and commercial core of the city known as Medford Square, which is located along High Street at the base of the hill to the south.''
+''The house is sited on a minimal suburban lot within a planned subdivision dating largely to the 1890s. The function and history of the gabled building located directly behind the main house remains ambiguous. Although displaying the appearance of an elaborate carriage house, it had been converted to exclusively residential use by 1897, according its depiction on period Sanborn atlases. This structure will therefore be documented in a separate MHC Inventory Form. A detached, two-bay, hip-roofed, clapboarded garage is located directly behind the main house toward the right rear corner of the lot. The area, which currently forms a Local Historic District, was documented in an MHC Area Inventory Form during the mid-1970s (MDF.M). The area abuts the Institutional and commercial core of the city known as Medford Square [[Category:Medford Square]], which is located along High Street at the base of the hill to the south.''
 
 '''HISTORICAL NARRATIVE'''
 
@@ -118,7 +118,7 @@ NRDIS (4/21/1975); LHD (2/15/1985)
 
 ''John W. Russell, probable architect''
 
-''A 1970s area form of the Hillside Avenue Historic District identifies John W. Russell as the architect of both 16 and 20 Hillside Avenue, both similar architecturally and both constructed for Frank Hervey, suggesting Russell designed all three. Directories from the time show that Russell lived in Medford and had an office on Tremont Street in Boston. John W. Russell (b. c. 1852) resided in a boarding house at 68 Ashland Street between 1890 and 1930. He maintained offices in Boston at 5 Pemberton Square during the 1890s and 110 Tremont Street between 1920 and 1930. Although little is known regarding Russell’s training, his partner between 1905 and 1927, Henry Preston Clark (1853-1927) was educated at M.I.T. and the Academy des Beaux Arts in Paris, the pinnacle of architectural training worldwide during the late-19<sup>th</sup> century, suggesting Russell’s qualifications were of a similar caliber. The firm received commissions for a number of high-profile buildings and residences in the region, including the Public Library of Hyde Park at 35 Harvard Avenue, Boston (BOS.10957), 15 Channing Place, Cambridge (1899), the W.C. English House (1912), the Teresa A. Crowley House (1909, 86 Dean Road, BKL.1533) and the Hermann F. Clarke House (1916, 420 Warren Street, BKL.1276), the last three in Brookline.''<ref>BOS.10957.</ref>
+''A 1970s area form of the Hillside Avenue Historic District [[Category:Hillside Avenue Historic District]] identifies John W. Russell as the architect of both 16 and 20 Hillside Avenue, both similar architecturally and both constructed for Frank Hervey, suggesting Russell designed all three. Directories from the time show that Russell lived in Medford and had an office on Tremont Street in Boston. John W. Russell (b. c. 1852) resided in a boarding house at 68 Ashland Street between 1890 and 1930. He maintained offices in Boston at 5 Pemberton Square during the 1890s and 110 Tremont Street between 1920 and 1930. Although little is known regarding Russell’s training, his partner between 1905 and 1927, Henry Preston Clark (1853-1927) was educated at M.I.T. and the Academy des Beaux Arts in Paris, the pinnacle of architectural training worldwide during the late-19<sup>th</sup> century, suggesting Russell’s qualifications were of a similar caliber. The firm received commissions for a number of high-profile buildings and residences in the region, including the Public Library of Hyde Park at 35 Harvard Avenue, Boston (BOS.10957), 15 Channing Place, Cambridge (1899), the W.C. English House (1912), the Teresa A. Crowley House (1909, 86 Dean Road, BKL.1533) and the Hermann F. Clarke House (1916, 420 Warren Street, BKL.1276), the last three in Brookline.''<ref>BOS.10957.</ref>
 
 '''BIBLIOGRAPHY and/or REFERENCES'''
 
@@ -130,7 +130,7 @@ Medford City Directories, 1890, 1900, 1909, 1916, 1918, 1920, 1924, 1938
 
 1855 H.F. Walling Map of Medford
 
-1875 F. W. Beers Atlas, P. 108, Medford Square
+1875 F. W. Beers Atlas, P. 108, Medford Square [[Category:Medford Square]]
 
 1889 Atlas of Medford by George H. Walker Co., Boston
 

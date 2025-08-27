@@ -45,7 +45,7 @@ NRDIS (4/21/1975); LHD (2/15/1985)
 {|
 | '''Town/City:''' Medford
 |-
-| '''Place:''' Medford Square
+| '''Place:''' Medford Square [[Category:Medford Square]]
 |-
 | '''Address:''' 27 Hillside Ave.
 |-
@@ -54,14 +54,14 @@ NRDIS (4/21/1975); LHD (2/15/1985)
 | '''Uses:''' '''Present: Two-family Residential'''
 |-
 |
-<blockquote>'''Original: Single-family Residential'''
+<blockquote>'''Original: Single-family Residential [[Category:Single-family Residential]]'''
 </blockquote>
 |-
 | '''Date of''' '''Construction:''' 1890-1898
 |-
 | '''Source:''' Maps, plans
 |-
-| '''Style/Form:''' Colonial Revival
+| '''Style/Form:''' Colonial Revival [[Category:Colonial Revival]]
 |-
 | '''Architect/Builder:''' Unknown
 |-
@@ -76,7 +76,7 @@ NRDIS (4/21/1975); LHD (2/15/1985)
 </blockquote>
 |-
 |
-<blockquote>'''Roof: Asphalt shingle'''
+<blockquote>'''Roof: Asphalt [[Category:Roof:Asphalt]] shingle'''
 </blockquote>
 |-
 | '''Outbuildings/Secondary Structures:''' One-car garage
@@ -102,9 +102,9 @@ NRDIS (4/21/1975); LHD (2/15/1985)
 
 ''Describe architectural features. Evaluate the characteristics of this building in terms of other buildings within the community.''
 
-''The Colonial Revival style of the Edward A. Badger House differs from its Queene Anne [[Category:Shingle Style/Queen Anne]] neighbors, although all the houses were constructed during the 1890s. In contrast to their complex, asymmetrical, picturesque aesthetic, the two-and-a-half story, double-pile Badger House emphasizes symmetry and rationality in its compact massing under a hip roof. The façade and side elevations have large, widely spaced openings, and its large expanses of flat wall provide another contrast to others in the area. The first floor of the main façade is covered by an enclosed single-story porch with a flat roof. The elevated central bay of the porch and its balcony functions as a formal entrance pavilion. The full porch is not depicted on maps through 1936, suggesting it was added during the second half of the 20<sup>th</sup> century; maps do show the elaborated central section. Additional massing is provided by a two-story, single-pile rear ell that is two rooms wide with a flat roof. The ell is visible on a map from 1900, suggesting it is original. There are three gabled dormers on the main façade of the roof and a single gabled dormer centered on the rear slope. On the rear pile of the south elevation is a two-story polygonal bay. The house sits on a parged concrete foundation, is covered in stucco, and has an asphalt shingle roof. Two brick chimneys – exit the roof, one on the rear of the house, and the second centered on the south elevation.''
+''The Colonial Revival [[Category:Colonial Revival]] style of the Edward A. Badger House differs from its Queene Anne [[Category:Shingle Style/Queen Anne]] neighbors, although all the houses were constructed during the 1890s. In contrast to their complex, asymmetrical, picturesque aesthetic, the two-and-a-half story, double-pile Badger House emphasizes symmetry and rationality in its compact massing under a hip roof. The façade and side elevations have large, widely spaced openings, and its large expanses of flat wall provide another contrast to others in the area. The first floor of the main façade is covered by an enclosed single-story porch with a flat roof. The elevated central bay of the porch and its balcony functions as a formal entrance pavilion. The full porch is not depicted on maps through 1936, suggesting it was added during the second half of the 20<sup>th</sup> century; maps do show the elaborated central section. Additional massing is provided by a two-story, single-pile rear ell that is two rooms wide with a flat roof. The ell is visible on a map from 1900, suggesting it is original. There are three gabled dormers on the main façade of the roof and a single gabled dormer centered on the rear slope. On the rear pile of the south elevation is a two-story polygonal bay. The house sits on a parged concrete foundation, is covered in stucco, and has an asphalt shingle roof. Two brick chimneys – exit the roof, one on the rear of the house, and the second centered on the south elevation.''
 
-''A few Colonial Revival decorative features are found on the house. The main cornice is lined by modillions and smaller dentils. The hipped roof is capped by an open observatory, also popularly known as a widow’s walk, surrounded by a balustrade that matches the one found on the roof of the enclosed porch. On the second floor of the main façade, the center window is an oval oculus window. Metal awnings cover the other two windows. The windows on the house are mostly two-over-two sash protected by storm windows, although six-over-two sash are visible on the north elevation of the house.''
+''A few Colonial Revival [[Category:Colonial Revival]] decorative features are found on the house. The main cornice is lined by modillions and smaller dentils. The hipped roof is capped by an open observatory, also popularly known as a widow’s walk, surrounded by a balustrade that matches the one found on the roof of the enclosed porch. On the second floor of the main façade, the center window is an oval oculus window. Metal awnings cover the other two windows. The windows on the house are mostly two-over-two sash protected by storm windows, although six-over-two sash are visible on the north elevation of the house.''
 
 ''The Badger House faces west across Hillside Avenue, at its intersection with Grandview Avenue, which marks the northern boundary of the lot. The Badger House’s lot is small and very steep, with a large hill leading up to the front of the house. A few mature trees and shrubs surround the house, and a small wood frame one-car, end-gable detached garage is located on the north side of the house. It was built as a single-family house, but serves as a two-family today.''
 
@@ -120,7 +120,7 @@ NRDIS (4/21/1975); LHD (2/15/1985)
 
 ''Beatrice Badger, daughter of Edward and Alice, was born in Medford on July 20, 1885. She lived with her father her whole life, even after her marriage to Henry S. Perrin, a bank teller by profession, on November 23, 1912. The Badgers and Perrins appear on federal census records at the address from 1900 through 1940. Throughout this period they shared the house with in-laws and multiple generations. In 1900, Edward and Beatrice Badger were living with his sister, Lulu, her husband, Albert E. Covelle (an optician), and an Irish servant, Julia H. Ford. By 1910 the Covelles had moved out, and the Irish servant had been replaced by a Scottish one, Frances Dean. The Perrins had two sons, Badger and David. Ms. Dean was still with the family according to the following census of 1920. After Edward Badger’s death in 1929, the Perrin family was alone in the house, and no longer had a servant living with them. By 1940, the Perrin’s elder son, Badger, had moved out, leaving only Henry, Beatrice, and David Perrin. Henry Perrin listed a Winchester address on his 1942 World War II draft registration card, suggesting the house was sold out of the Badger family after more than 40 years.''
 
-''The Badger House is part of the Hillside Avenue Historic District, which was listed in the National Register of Historic Places on April 21, 1975 and which was made a local historic district on February 15, 1985.''
+''The Badger House is part of the Hillside Avenue Historic District [[Category:Hillside Avenue Historic District]], which was listed in the National Register of Historic Places on April 21, 1975 and which was made a local historic district on February 15, 1985.''
 
 '''BIBLIOGRAPHY and/or REFERENCES'''
 
@@ -148,7 +148,7 @@ Cleveland, Edmund Janes and Horace Gillette Cleveland. ''The Genealogy of the Cl
 
 ''<span class="underline">Unpublished Sources</span>''
 
-''Herzan, J. and B. R. Pfeiffer. “MDF.M – Hillside Avenue Historic District,” Massachusetts Historical Commission Area Inventory Form. For the City of Medford, May, 1975.''
+''Herzan, J. and B. R. Pfeiffer. “MDF.M – Hillside Avenue Historic District [[Category:Hillside Avenue Historic District]],” Massachusetts Historical Commission Area Inventory Form. For the City of Medford, May, 1975.''
 
 ''Middlesex South Registry of Deeds Plan Book 63, Plan 26''
 

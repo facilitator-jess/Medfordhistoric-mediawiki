@@ -48,7 +48,7 @@ NRDIS (4/21/1975); LHD (2/15/1985)
 {|
 | '''Town/City:''' Medford
 |-
-| '''Place:''' Medford Square
+| '''Place:''' Medford Square [[Category:Medford Square]]
 |-
 | '''Address:''' 8 Grandview Avenue
 |-
@@ -57,7 +57,7 @@ NRDIS (4/21/1975); LHD (2/15/1985)
 | '''Uses:''' '''Present: Two-family Residential'''
 |-
 |
-<blockquote>'''Original: Single-family Residential'''
+<blockquote>'''Original: Single-family Residential [[Category:Single-family Residential]]'''
 </blockquote>
 |-
 | '''Date of''' '''Construction:''' 1889-1890
@@ -79,7 +79,7 @@ NRDIS (4/21/1975); LHD (2/15/1985)
 </blockquote>
 |-
 |
-<blockquote>'''Roof: Asphalt Shingle'''
+<blockquote>'''Roof: Asphalt [[Category:Roof:Asphalt]] Shingle'''
 </blockquote>
 |-
 | '''Outbuildings/Secondary Structures:''' Carriage house, contemporaneous to the house
@@ -92,7 +92,7 @@ NRDIS (4/21/1975); LHD (2/15/1985)
 |-
 | '''Acreage:''' 0.29 A
 |-
-| '''Setting: In a densely-settled neighborhood of similar large Queene Anne [[Category:Shingle Style/Queen Anne]] and Colonial Revival single-family houses most built during the 1890s.'''
+| '''Setting: In a densely-settled neighborhood of similar large Queene Anne [[Category:Shingle Style/Queen Anne]] and Colonial Revival [[Category:Colonial Revival]] single-family houses most built during the 1890s.'''
 |}
 
  Recommended for listing in the National Register of Historic Places.
@@ -123,7 +123,7 @@ NRDIS (4/21/1975); LHD (2/15/1985)
 
 ''The Manfred E. Nichols House was owned by a series of dry goods merchants. Manfred Earl Nichols (1837-1899), based in Charlestown, first appears in directories at the address in 1890.''<ref>The 1890 directory lists Nichols at 3 Hillside Avenue; perhaps prior to the construction and naming of Grandview Ave. Beginning in 1893 he is listed at 3 Grandview Avenue.</ref> ''He is listed as living on Grandview Avenue for the rest of the 1890s, but does not appear on the 1900 census at the address, suggesting that he had moved by that time. That year, flour dealer John McPherson is listed at the address in census returns. McPherson lived in the house with his wife Eudora, two sons, a niece, and an Irish servant. By 1908 the O’Callaghan family had moved into the Nichols House. That year John H. O’Callaghan, also in the dry goods business, was listed in Medford directories at the address. In 1910, the census enumerated O’Callaghan, his wife Fannie (sometimes shown as Annie), and their nine children – John H. Jr., Madeline, Mary, Camilla, Frances, Helen, Leonard, William, and Robert. The O’Callaghan family owned the house until 1965, and was enumerated in census records at the address throughout the first half of the century. Several of the family members are shown consistently living in the house in directories as well. While the males of the family usually had sales jobs such as a car dealer or a brewery, the women held stenography or secretarial positions. The house has had several different owners since the O’Callaghan family sold it in 1965.''
 
-''The Manfred E. Nichols House is part of the Hillside Avenue Historic District, which was listed in the National Register of Historic Places on April 21, 1975 and which was made a local historic district on February 15, 1985.''
+''The Manfred E. Nichols House is part of the Hillside Avenue Historic District [[Category:Hillside Avenue Historic District]], which was listed in the National Register of Historic Places on April 21, 1975 and which was made a local historic district on February 15, 1985.''
 
 ''Coburn &amp; Sons, Architects''
 

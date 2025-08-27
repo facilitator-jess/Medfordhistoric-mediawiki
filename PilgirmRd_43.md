@@ -45,23 +45,23 @@ LHD 2002
 {|
 | '''Town/City:''' Medford
 |-
-| '''Place:''' Medford Square
+| '''Place:''' Medford Square [[Category:Medford Square]]
 |-
 | '''Address:''' 43 Pilgrim Road
 |-
 | '''Historic Name:''' Lawrence F. White House
 |-
-| '''Uses:''' '''Present: Single-family Residential'''
+| '''Uses:''' '''Present: Single-family Residential [[Category:Single-family Residential]]'''
 |-
 |
-<blockquote>'''Original: Single-family Residential'''
+<blockquote>'''Original: Single-family Residential [[Category:Single-family Residential]]'''
 </blockquote>
 |-
 | '''Date of''' '''Construction:''' 1997
 |-
 | '''Source:''' Assessor’s records
 |-
-| '''Style/Form:''' Colonial Revival ‘Millennium Mansion;’ gable block
+| '''Style/Form:''' Colonial Revival [[Category:Colonial Revival]] ‘Millennium Mansion;’ gable block
 |-
 | '''Architect/Builder:''' Unknown
 |-
@@ -76,7 +76,7 @@ LHD 2002
 </blockquote>
 |-
 |
-<blockquote>'''Roof: Asphalt shingle'''
+<blockquote>'''Roof: Asphalt [[Category:Roof:Asphalt]] shingle'''
 </blockquote>
 |-
 | '''Outbuildings/Secondary Structures:''' None
@@ -89,7 +89,7 @@ LHD 2002
 |-
 | '''Acreage:''' 0.20 A
 |-
-| '''Setting: In a densely-settled residential neighborhood developed during the 1920s and 1930s. Most neighboring houses are smaller Colonial Revival and Tudor single-family houses.'''
+| '''Setting: In a densely-settled residential neighborhood developed during the 1920s and 1930s. Most neighboring houses are smaller Colonial Revival [[Category:Colonial Revival]] and Tudor single-family houses.'''
 |}
 
  Recommended for listing in the National Register of Historic Places.
@@ -102,7 +102,7 @@ LHD 2002
 
 ''Describe architectural features. Evaluate the characteristics of this building in terms of other buildings within the community.''
 
-''The traditional late 20<sup>th</sup> century styling of the Lawrence F. White House is a contrast to the earlier 1920s and 1930s Colonial Revival and Tudor-style houses that line the rest of Pilgrim Road. Employing decorative devices such as a projecting gable and a round-headed window, the house is an early example of the suburban type designated ‘millennium mansion’ in McAlester’s new edition of A Field Guide to American Houses.''<ref>(New York: Knopf, 2013) pp. 707-715.</ref> ''The White House is a two-story, double-pile, side-gable single-family house that is five bays wide with a center entry. Even with its modern suburban form and styling, the house does not have a garage. Like most modern houses, the building sits on a poured concrete foundation, is covered in vinyl clapboard siding, and has an asphalt shingle roof. An open porch with a shed roof shelters the first floor of the main façade. The porch is supported by turned posts and balusters reminiscent of the Queene Anne [[Category:Shingle Style/Queen Anne]] style. The main entry door has a large oval of glazing in the center, and is framed by full-height sidelights. One of the few distinct architectural features on the house is the window in the second story above the main entry set into a projecting gabled bay. The window is a large fixed pane flanked by casement windows; all three sections are surmounted by a full-arched window. The proportions of this composition, though a stylistic reference to the Palladian or Venetian form, are distinctly modern in their execution. Single-story polygonal bays are located in the right half of the façade and rear pile of the right elevation, suggesting the location of entertaining spaces such as living and dining rooms in the interior plan on that side of the building. The other windows on the house are modern one-over-one sash.''
+''The traditional late 20<sup>th</sup> century styling of the Lawrence F. White House is a contrast to the earlier 1920s and 1930s Colonial Revival [[Category:Colonial Revival]] and Tudor-style houses that line the rest of Pilgrim Road. Employing decorative devices such as a projecting gable and a round-headed window, the house is an early example of the suburban type designated ‘millennium mansion’ in McAlester’s new edition of A Field Guide to American Houses.''<ref>(New York: Knopf, 2013) pp. 707-715.</ref> ''The White House is a two-story, double-pile, side-gable single-family house that is five bays wide with a center entry. Even with its modern suburban form and styling, the house does not have a garage. Like most modern houses, the building sits on a poured concrete foundation, is covered in vinyl clapboard siding, and has an asphalt shingle roof. An open porch with a shed roof shelters the first floor of the main façade. The porch is supported by turned posts and balusters reminiscent of the Queene Anne [[Category:Shingle Style/Queen Anne]] style. The main entry door has a large oval of glazing in the center, and is framed by full-height sidelights. One of the few distinct architectural features on the house is the window in the second story above the main entry set into a projecting gabled bay. The window is a large fixed pane flanked by casement windows; all three sections are surmounted by a full-arched window. The proportions of this composition, though a stylistic reference to the Palladian or Venetian form, are distinctly modern in their execution. Single-story polygonal bays are located in the right half of the façade and rear pile of the right elevation, suggesting the location of entertaining spaces such as living and dining rooms in the interior plan on that side of the building. The other windows on the house are modern one-over-one sash.''
 
 ''Sited on a cul-de-sac at the end of Pilgrim Road, the White House is elevated slightly above the street and faces north. Because of the building’s slight elevation, a long brick and slate stoop leads up to the porch and main entry.''
 
@@ -116,7 +116,7 @@ In 1984, the group sold their shares in the undeveloped Lot B to Frank J. and Ch
 
 The White House was built slightly later than the other two; the reason for the delay is unclear. The Scuderis finally sold the last lot to Lawrence F. and Lisa N. White in 1997.
 
-''Even though it was recently constructed, the Lawrence F. White House is part of the Hillside Avenue Historic District because it was built on land included in the district. The district was listed in the National Register of Historic Places on April 21, 1975 and was made a local historic district on February 15, 1985. This property was included in the expansion of the Hillside LHD in 2002.''
+''Even though it was recently constructed, the Lawrence F. White House is part of the Hillside Avenue Historic District [[Category:Hillside Avenue Historic District]] because it was built on land included in the district. The district was listed in the National Register of Historic Places on April 21, 1975 and was made a local historic district on February 15, 1985. This property was included in the expansion of the Hillside LHD in 2002.''
 
 '''BIBLIOGRAPHY and/or REFERENCES'''
 

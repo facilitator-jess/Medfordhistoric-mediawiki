@@ -45,16 +45,16 @@ NRDIS (4/21/1975); LHD (2/15/1985)
 {|
 | '''Town/City:''' Medford
 |-
-| '''Place:''' Medford Square
+| '''Place:''' Medford Square [[Category:Medford Square]]
 |-
 | '''Address:''' 20 Hillside Avenue
 |-
 | '''Historic Name:''' Hervey - Seaburg House
 |-
-| '''Uses:''' '''Present: Single-family Residential'''
+| '''Uses:''' '''Present: Single-family Residential [[Category:Single-family Residential]]'''
 |-
 |
-<blockquote>'''Original: Single-family Residential'''
+<blockquote>'''Original: Single-family Residential [[Category:Single-family Residential]]'''
 </blockquote>
 |-
 | '''Date of''' '''Construction:''' 1889-1898
@@ -76,7 +76,7 @@ NRDIS (4/21/1975); LHD (2/15/1985)
 </blockquote>
 |-
 |
-<blockquote>'''Roof: Asphalt shingle'''
+<blockquote>'''Roof: Asphalt [[Category:Roof:Asphalt]] shingle'''
 </blockquote>
 |-
 | '''Outbuildings/Secondary Structures:''' None
@@ -89,7 +89,7 @@ NRDIS (4/21/1975); LHD (2/15/1985)
 |-
 | '''Acreage:''' 0.08 A
 |-
-| '''Setting: In a densely-settled neighborhood of large, contemporaneous Colonial Revival and Queene Anne [[Category:Shingle Style/Queen Anne]] single-family houses. The neighborhood’s steep hillside location provides views down into Medford and Boston.'''
+| '''Setting: In a densely-settled neighborhood of large, contemporaneous Colonial Revival [[Category:Colonial Revival]] and Queene Anne [[Category:Shingle Style/Queen Anne]] single-family houses. The neighborhood’s steep hillside location provides views down into Medford and Boston.'''
 |}
 
  Recommended for listing in the National Register of Historic Places.
@@ -120,11 +120,11 @@ NRDIS (4/21/1975); LHD (2/15/1985)
 
 ''Nels Henry Seaburg (21 August 1894 – 22 July 1955) and his family occupied the house for the middle part of the 20<sup>th</sup> century.''<ref>Birth and death dates from Seaburg’s Mason membership card.</ref> ''Seaburg purchased the house from Edgar J. Hervey in 1922, a year after his marriage to Eva S. (d. 1959). Seaburg is listed in directories from the 1930s and 1940s as a clerk and an office manager working in Boston. In addition to the family house on Hillside Avenue, the Seaburgs also had a summer residence in Gloucester, as evidenced by directories from there in the 1930s. The Seaburgs are shown on the 1930 and 1940 census at their house on Hillside Avenue, along with their children, Carl G. and twins Nancy E. and Alan L. Although Mr. and Mrs. Seaburg died in the 1950s, the Seaburg children held on to the family house for a few years before selling it in 1965 to new owners.''
 
-''The Nels H. Seaburg House is part of the Hillside Avenue Historic District, which was listed in the National Register of Historic Places on April 21, 1975 and which was made a local historic district on February 15, 1985.''
+''The Nels H. Seaburg House is part of the Hillside Avenue Historic District [[Category:Hillside Avenue Historic District]], which was listed in the National Register of Historic Places on April 21, 1975 and which was made a local historic district on February 15, 1985.''
 
 ''John W. Russell, probable architect''
 
-''A 1970s area form of the Hillside Avenue Historic District identifies John W. Russell as the architect of both 16 and 20 Hillside Avenue, both similar architecturally and both constructed for Frank Hervey, suggesting Russell designed all three. Directories from the time show that Russell lived in Medford and had an office on Tremont Street in Boston. John W. Russell (b. c. 1852) resided in a boarding house at 68 Ashland Street between 1890 and 1930. He maintained offices in Boston at 5 Pemberton Square during the 1890s and 110 Tremont Street between 1920 and 1930. Although little is known regarding Russell’s training, his partner between 1905 and 1927, Henry Preston Clark (1853-1927) was educated at M.I.T. and the Academy des Beaux Arts in Paris, the pinnacle of architectural training worldwide during the late-19<sup>th</sup> century. The firm received commissions for a number of high-profile buildings and residences in the region, including the Public Library of Hyde Park at 35 Harvard Avenue, Boston (BOS.10957), 15 Channing Place, Cambridge (1899), the W.C. English House (1912), the Teresa A. Crowley House (1909, 86 Dean Road, BKL.1533) and the Hermann F. Clarke House (1916, 420 Warren Street, BKL.1276), the last three in Brookline.''<ref>BOS.10957</ref>
+''A 1970s area form of the Hillside Avenue Historic District [[Category:Hillside Avenue Historic District]] identifies John W. Russell as the architect of both 16 and 20 Hillside Avenue, both similar architecturally and both constructed for Frank Hervey, suggesting Russell designed all three. Directories from the time show that Russell lived in Medford and had an office on Tremont Street in Boston. John W. Russell (b. c. 1852) resided in a boarding house at 68 Ashland Street between 1890 and 1930. He maintained offices in Boston at 5 Pemberton Square during the 1890s and 110 Tremont Street between 1920 and 1930. Although little is known regarding Russell’s training, his partner between 1905 and 1927, Henry Preston Clark (1853-1927) was educated at M.I.T. and the Academy des Beaux Arts in Paris, the pinnacle of architectural training worldwide during the late-19<sup>th</sup> century. The firm received commissions for a number of high-profile buildings and residences in the region, including the Public Library of Hyde Park at 35 Harvard Avenue, Boston (BOS.10957), 15 Channing Place, Cambridge (1899), the W.C. English House (1912), the Teresa A. Crowley House (1909, 86 Dean Road, BKL.1533) and the Hermann F. Clarke House (1916, 420 Warren Street, BKL.1276), the last three in Brookline.''<ref>BOS.10957</ref>
 
 '''BIBLIOGRAPHY and/or REFERENCES'''
 

@@ -43,16 +43,16 @@ Assessor’s Number USGS Quad Area(s) Form Number
 {|
 | '''Town/City:''' Medford
 |-
-| '''Place:''' Medford Square
+| '''Place:''' Medford Square [[Category:Medford Square]]
 |-
 | '''Address:''' 12 Governors Avenue
 |-
 | '''Historic Name:''' Mary B. Held House
 |-
-| '''Uses:''' '''Present: Single-family Residential'''
+| '''Uses:''' '''Present: Single-family Residential [[Category:Single-family Residential]]'''
 |-
 |
-<blockquote>'''Original: Single-family Residential'''
+<blockquote>'''Original: Single-family Residential [[Category:Single-family Residential]]'''
 </blockquote>
 |-
 | '''Date of''' '''Construction:''' 2005
@@ -74,7 +74,7 @@ Assessor’s Number USGS Quad Area(s) Form Number
 </blockquote>
 |-
 |
-<blockquote>'''Roof: Asphalt shingle'''
+<blockquote>'''Roof: Asphalt [[Category:Roof:Asphalt]] shingle'''
 </blockquote>
 |-
 | '''Outbuildings/Secondary Structures:''' None
@@ -87,7 +87,7 @@ Assessor’s Number USGS Quad Area(s) Form Number
 |-
 | '''Acreage:''' 0.23 A
 |-
-| '''Setting: At a transition point between the more commercial area of Medford Square and a residential area to the north. Most of the buildings in the area are older, constructed around the turn of the 20<sup>th</sup> century or during the first half of the century.'''
+| '''Setting: At a transition point between the more commercial area of Medford Square [[Category:Medford Square]] and a residential area to the north. Most of the buildings in the area are older, constructed around the turn of the 20<sup>th</sup> century or during the first half of the century.'''
 |}
 
  Recommended for listing in the National Register of Historic Places.
@@ -114,7 +114,7 @@ Assessor’s Number USGS Quad Area(s) Form Number
 
 ''TR Recovery filed a plan with the Middlesex South Registry of Deeds in 2004 showing new lot lines for the land they purchased from Mrs. Held. This plan divided the land into two lots, one of about 10,000 square feet and the second a little less than 8,000 square feet. TR Recovery appears to have built houses on both lots, a house at 25 Grandview Avenue in 2003 and the Held House in 2005. After the houses were built, TR Recovery sold the properties to their current owners.''
 
-''Even though it was recently constructed, the Mary B. Held House is part of the Hillside Avenue Historic District because it was built on land included in the district. The district was listed in the National Register of Historic Places on April 21, 1975 and was made a local historic district on February 15, 1985.''
+''Even though it was recently constructed, the Mary B. Held House is part of the Hillside Avenue Historic District [[Category:Hillside Avenue Historic District]] because it was built on land included in the district. The district was listed in the National Register of Historic Places on April 21, 1975 and was made a local historic district on February 15, 1985.''
 
 '''BIBLIOGRAPHY and/or REFERENCES'''
 

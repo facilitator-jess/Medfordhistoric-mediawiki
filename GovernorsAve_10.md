@@ -45,7 +45,7 @@ LHD 2002
 {|
 | '''Town/City:''' Medford
 |-
-| '''Place:''' ''(neighborhood or village)'': Medford Square
+| '''Place:''' ''(neighborhood or village)'': Medford Square [[Category:Medford Square]]
 |-
 | '''Address:''' 10 Governors Avenue
 |-

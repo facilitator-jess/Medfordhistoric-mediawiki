@@ -45,7 +45,7 @@ NRDIS (4/21/1975); LHD (2/15/1985)
 {|
 | '''Town/City:''' Medford
 |-
-| '''Place:''' Medford Square
+| '''Place:''' Medford Square [[Category:Medford Square]]
 |-
 | '''Address:''' 35 Grandview Avenue
 |-
@@ -54,7 +54,7 @@ NRDIS (4/21/1975); LHD (2/15/1985)
 | '''Uses:''' '''Present: Condominiums'''
 |-
 |
-<blockquote>'''Original: Single-family Residential'''
+<blockquote>'''Original: Single-family Residential [[Category:Single-family Residential]]'''
 </blockquote>
 |-
 | '''Date of''' '''Construction:''' 1893-1895
@@ -89,7 +89,7 @@ NRDIS (4/21/1975); LHD (2/15/1985)
 |-
 | '''Acreage:''' 13,407 sq. ft.
 |-
-| '''Setting: In a densely-settled residential neighborhood with other houses of a similar age, although most are done in the Queene Anne [[Category:Shingle Style/Queen Anne]] or Colonial Revival styles.'''
+| '''Setting: In a densely-settled residential neighborhood with other houses of a similar age, although most are done in the Queene Anne [[Category:Shingle Style/Queen Anne]] or Colonial Revival [[Category:Colonial Revival]] styles.'''
 |}
 
  Recommended for listing in the National Register of Historic Places.
@@ -118,7 +118,7 @@ NRDIS (4/21/1975); LHD (2/15/1985)
 </blockquote>
 ''White was also active in various community organizations, particularly Irish groups like the Ancient Order of the Hibernians and the Fenian movement. White married first Hannah Doyle, a Medford resident; the two had a daughter, also named Hannah. After his first wife’s death, White married Julia Morrison of Lenox on April 19, 1884.''<ref>White’s obituary gives his second wife’s name as Sarah, but census and marriage records all give her name as Julia.</ref> ''The couple had no children. While attending events marking George Washington’s birthday in 1907, White took a short fall down a set of stairs. Although he was expected to recover, he died several days later.''<ref>On his death certificate and in his obituary White’s place of residence and place of death are listed as 34 Salem Street. However all of the census and directories checked list White as living at the house on Grandview Avenue. The reason for such closely-placed residences is unknown.</ref>
 
-''Between 1855 and 1875 White acquired a large piece of land set back from High Street in Medford Square between Brooks Lane, which would become Governors Avenue during the early 1890s, and the Estate of Thatcher Magoun. A building is shown in the southeast corner of the property in 1875, but its location and scale make it unlikely that it is the large stone house that today stands at 35 Grandview Avenue. Later maps show other buildings on the property, but the stone house was likely built between 1893 and 1895; in 1893, White and his family were still listed in directories as residing at 13 Union Street in Medford. By 1895, however, White was listed as living on Grandview Avenue (no number given). Given White’s occupation and the impressive construction of the house, he likely built it himself as a showpiece of his work and a sign of his success. Around the same time, two large Queene Anne [[Category:Shingle Style/Queen Anne]]-style houses were built on his property to the south of the main house at 27 Grandview Avenue (MDF.286) and 31 Grandview Avenue (MDF.394). It is unclear if White built these as well (they are wood frame rather than stone) and what their purpose was, whether for sale or rent. Maps show that the two properties were divided from the larger White property between 1903 and 1910.''
+''Between 1855 and 1875 White acquired a large piece of land set back from High Street in Medford Square [[Category:Medford Square]] between Brooks Lane, which would become Governors Avenue during the early 1890s, and the Estate of Thatcher Magoun. A building is shown in the southeast corner of the property in 1875, but its location and scale make it unlikely that it is the large stone house that today stands at 35 Grandview Avenue. Later maps show other buildings on the property, but the stone house was likely built between 1893 and 1895; in 1893, White and his family were still listed in directories as residing at 13 Union Street in Medford. By 1895, however, White was listed as living on Grandview Avenue (no number given). Given White’s occupation and the impressive construction of the house, he likely built it himself as a showpiece of his work and a sign of his success. Around the same time, two large Queene Anne [[Category:Shingle Style/Queen Anne]]-style houses were built on his property to the south of the main house at 27 Grandview Avenue (MDF.286) and 31 Grandview Avenue (MDF.394). It is unclear if White built these as well (they are wood frame rather than stone) and what their purpose was, whether for sale or rent. Maps show that the two properties were divided from the larger White property between 1903 and 1910.''
 
 ''Walter S. Moody (b. c. 1872) purchased the property shortly after White’s death. He was listed in the 1910 census as living in the house with his sister, Hattie E., and her husband, Jesse C. Rollins. In 1914 Moody married Mary Pierce (b. c. 1889) in Chelsea, and the couple continued to reside in the White House. They are listed there in the 1920 census along with their daughter Louella K., and Mary’s parents, Harry C. and Jennie Pierce. Moody’s sister and brother-in-law had moved out by this time. Moody was a dentist by profession with an office in Boston. In 1920 the Moodys sold the property to Nina W. Morgan (b. c. 1885). The 1930 census records Mrs. Morgan at the address along with her husband Charles (b. c. 1878), five children, and a Canadian maid. Charles Morgan was a physician with an office in Boston. Although some of the children were quite young at the time of the 1930 census, only ten years later they appear to be out of the house, as the only residents listed are Charles and Nina Morgan. The Morgans sold the house in 1947, and it has passed through several owners since then. The building was converted into three condominium units in 2000.''
 

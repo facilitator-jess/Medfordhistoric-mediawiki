@@ -45,16 +45,16 @@ LHD 2002
 {|
 | '''Town/City:''' Medford
 |-
-| '''Place:''' Medford Square
+| '''Place:''' Medford Square [[Category:Medford Square]]
 |-
 | '''Address:''' 25 Grandview Avenue
 |-
 | '''Historic Name:''' Mary B. Held House
 |-
-| '''Uses:''' '''Present: Single-family Residential'''
+| '''Uses:''' '''Present: Single-family Residential [[Category:Single-family Residential]]'''
 |-
 |
-<blockquote>'''Original: Single-family Residential'''
+<blockquote>'''Original: Single-family Residential [[Category:Single-family Residential]]'''
 </blockquote>
 |-
 | '''Date of''' '''Construction:''' 2003
@@ -76,7 +76,7 @@ LHD 2002
 </blockquote>
 |-
 |
-<blockquote>'''Roof: Asphalt shingle'''
+<blockquote>'''Roof: Asphalt [[Category:Roof:Asphalt]] shingle'''
 </blockquote>
 |-
 | '''Outbuildings/Secondary Structures:''' None
@@ -110,13 +110,13 @@ LHD 2002
 
 ''Discuss the history of the building. Explain its associations with local (or state) history. Include uses of the building, and the role(s) the owners/occupants played within the community.''
 
-''The Mary B. Held House is a recent addition to the neighborhood, built on land that until recently belonged to the city of Medford. As early as 1855 the city had a high school at the base of Pasture Hill, and by 1875 had acquired more land in the area. Over the years, in addition to the school (later converted from a high school to a grammar school), the city added a central telephone exchange building, and a polling place. Another small lot on this city-owned parcel was sold or leased to the Medford Historical Society for their headquarters a century before c. 1916 (MDF.119). This piece of land in the heart of Medford Square essentially served multiple utilitarian purposes for the city.''
+''The Mary B. Held House is a recent addition to the neighborhood, built on land that until recently belonged to the city of Medford. As early as 1855 the city had a high school at the base of Pasture Hill, and by 1875 had acquired more land in the area. Over the years, in addition to the school (later converted from a high school to a grammar school), the city added a central telephone exchange building, and a polling place. Another small lot on this city-owned parcel was sold or leased to the Medford Historical Society for their headquarters a century before c. 1916 (MDF.119). This piece of land in the heart of Medford Square [[Category:Medford Square]] essentially served multiple utilitarian purposes for the city.''
 
 ''In the 1950s the land to the north of the historical society building was split into two parcels, a smaller parcel of 5,300 square feet surrounded by a larger parcel of 13,605 square feet (see plan, below). The reason for this odd division is unclear, but the smaller parcel was sold by the city first, in 1957. By the 1970s Mary B. Held and her husband Richard C. Held had inherited the smaller lot, and in 1977 they sold it to their son Ronald J. Held. In 1981 Mrs. Held acquired the larger 13,605 square foot parcel from the city of Medford, and that same year her son sold her the smaller parcel, leaving her in sole control of the two pieces of formerly city-owned land. Mrs. Held appears to have done nothing with the land, and in 2002 sold both parcels to TR Recovery Corporation. TR Recovery was registered in 1994 with an address in Middleton, although Anthony Centrella, the listed president, treasurer, and secretary, gives a Medford address; the company was involuntarily dissolved in 2012. No further information is available about the company.''
 
 ''TR Recovery filed a plan with the Middlesex South Registry of Deeds in 2004 showing new lot lines for the land they purchased from Mrs. Held. This plan divided the land into two lots, one of about 10,000 square feet and the second a little less than 8,000 square feet. TR Recovery appears to have built the houses on both lots, the Held House in 2003 and 12 Governors Avenue in 2005. After the houses were built, TR Recovery sold the properties to their current owners.''
 
-''Even though it was recently constructed, the Mary B. Held House is part of the Hillside Avenue Historic District because it was built on land included in the district. The district was listed in the National Register of Historic Places on April 21, 1975 and was made a local historic district on February 15, 1985.''
+''Even though it was recently constructed, the Mary B. Held House is part of the Hillside Avenue Historic District [[Category:Hillside Avenue Historic District]] because it was built on land included in the district. The district was listed in the National Register of Historic Places on April 21, 1975 and was made a local historic district on February 15, 1985.''
 
 '''BIBLIOGRAPHY and/or REFERENCES'''
 

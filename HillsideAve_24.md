@@ -45,13 +45,13 @@ NRDIS (4/21/1975); LHD (2/15/1985)
 {|
 | '''Town/City:''' Medford
 |-
-| '''Place:''' Medford Square
+| '''Place:''' Medford Square [[Category:Medford Square]]
 |-
 | '''Address:''' 24 Hillside Avenue
 |-
 | '''Historic Name:''' Hervey Carriage House - Patterson House
 |-
-| '''Uses:''' '''Present: Single-family Residential'''
+| '''Uses:''' '''Present: Single-family Residential [[Category:Single-family Residential]]'''
 |-
 |
 <blockquote>'''Original: Carriage House'''
@@ -76,7 +76,7 @@ NRDIS (4/21/1975); LHD (2/15/1985)
 </blockquote>
 |-
 |
-<blockquote>'''Roof: Asphalt shingle'''
+<blockquote>'''Roof: Asphalt [[Category:Roof:Asphalt]] shingle'''
 </blockquote>
 |-
 | '''Outbuildings/Secondary Structures:''' None
@@ -89,7 +89,7 @@ NRDIS (4/21/1975); LHD (2/15/1985)
 |-
 | '''Acreage:''' 0.08
 |-
-| '''Setting: In a densely-settled neighborhood of large, contemporaneous Colonial Revival and Queene Anne [[Category:Shingle Style/Queen Anne]] single-family houses. The neighborhood’s steep hillside location provides views down into Medford and Boston.'''
+| '''Setting: In a densely-settled neighborhood of large, contemporaneous Colonial Revival [[Category:Colonial Revival]] and Queene Anne [[Category:Shingle Style/Queen Anne]] single-family houses. The neighborhood’s steep hillside location provides views down into Medford and Boston.'''
 |}
 
  Recommended for listing in the National Register of Historic Places.
@@ -116,11 +116,11 @@ NRDIS (4/21/1975); LHD (2/15/1985)
 
 ''Edward Archibald Patterson purchased the house from Waldo S. Plastridge in 1920. At the time Plastridge was also the owner of 26 Hillside Avenue (MDF.381), the house directly in front of the Patterson House. This suggests that it was not until 1920 that the two buildings were under separate ownership, although as noted above, the Patterson House had residents living in it since it was built. Before purchasing the house, Patterson and his wife, Alice C. Pooley Patterson, were living with her family on Tufts Street, where they were listed in the 1920 census. At the time, they were both bookkeepers for a hardware store. Later directories list Patterson as a manager of a business at 8 Salem Street in Medford. Alice Patterson died on April 6, 1938. The directory from that year lists Patterson as the manager of the Sinclair Hardware Co. at 8-10 Salem Street. The 1940 census listed Patterson living with his son, sister-in-law, and a lodger. He was also listed as the proprietor of a hardware store, suggesting he had purchased Sinclair Hardware by that time. Patterson owned the house on Hillside Avenue until 1959, when he sold it to the current owners.''
 
-''The Patterson House is part of the Hillside Avenue Historic District, which was listed in the National Register of Historic Places on April 21, 1975 and which was made a local historic district on February 15, 1985.''
+''The Patterson House is part of the Hillside Avenue Historic District [[Category:Hillside Avenue Historic District]], which was listed in the National Register of Historic Places on April 21, 1975 and which was made a local historic district on February 15, 1985.''
 
 ''John W. Russell, probable architect''
 
-''A 1970s area form of the Hillside Avenue Historic District identifies John W. Russell as the architect of both 16 and 20 Hillside Avenue, both similar architecturally and both constructed for Frank Hervey, suggesting Russell designed all four of the buildings commissioned by Hervey at the time. Directories from the time show that Russell lived in Medford and had an office on Tremont Street in Boston. John W. Russell (b. c. 1852) resided in a boarding house at 68 Ashland Street between 1890 and 1930. He maintained offices in Boston at 5 Pemberton Square during the 1890s and 110 Tremont Street between 1920 and 1930. Although little is known regarding Russell’s training, his partner between 1905 and 1927, Henry Preston Clark (1853-1927) was educated at M.I.T. and the Academy des Beaux Arts in Paris, the pinnacle of architectural training worldwide during the late-19<sup>th</sup> century, suggesting Russell’s qualifications were of a similar caliber. The firm received commissions for a number of high-profile buildings and residences in the region, including the Public Library of Hyde Park at 35 Harvard Avenue, Boston (BOS.10957), 15 Channing Place, Cambridge (1899), the W.C. English House (1912), the Teresa A. Crowley House (1909, 86 Dean Road, BKL.1533) and the Hermann F. Clarke House (1916, 420 Warren Street, BKL.1276), the last three in Brookline.''<ref>BOS.10957.</ref>
+''A 1970s area form of the Hillside Avenue Historic District [[Category:Hillside Avenue Historic District]] identifies John W. Russell as the architect of both 16 and 20 Hillside Avenue, both similar architecturally and both constructed for Frank Hervey, suggesting Russell designed all four of the buildings commissioned by Hervey at the time. Directories from the time show that Russell lived in Medford and had an office on Tremont Street in Boston. John W. Russell (b. c. 1852) resided in a boarding house at 68 Ashland Street between 1890 and 1930. He maintained offices in Boston at 5 Pemberton Square during the 1890s and 110 Tremont Street between 1920 and 1930. Although little is known regarding Russell’s training, his partner between 1905 and 1927, Henry Preston Clark (1853-1927) was educated at M.I.T. and the Academy des Beaux Arts in Paris, the pinnacle of architectural training worldwide during the late-19<sup>th</sup> century, suggesting Russell’s qualifications were of a similar caliber. The firm received commissions for a number of high-profile buildings and residences in the region, including the Public Library of Hyde Park at 35 Harvard Avenue, Boston (BOS.10957), 15 Channing Place, Cambridge (1899), the W.C. English House (1912), the Teresa A. Crowley House (1909, 86 Dean Road, BKL.1533) and the Hermann F. Clarke House (1916, 420 Warren Street, BKL.1276), the last three in Brookline.''<ref>BOS.10957.</ref>
 
 '''BIBLIOGRAPHY and/or REFERENCES'''
 

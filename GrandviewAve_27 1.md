@@ -48,16 +48,16 @@ NRDIS (4/21/1975); LHD (2/15/1985)
 {|
 | '''Town/City:''' Medford
 |-
-| '''Place:''' Medford Square
+| '''Place:''' Medford Square [[Category:Medford Square]]
 |-
 | '''Address:''' 27 Grandview Avenue
 |-
 | '''Historic Name:''' Nicholas White Tenant House
 |-
-| '''Uses:''' '''Present: Single-family Residential'''
+| '''Uses:''' '''Present: Single-family Residential [[Category:Single-family Residential]]'''
 |-
 |
-<blockquote>'''Original: Single-family Residential'''
+<blockquote>'''Original: Single-family Residential [[Category:Single-family Residential]]'''
 </blockquote>
 |-
 | '''Date of''' '''Construction:''' 1889-1898
@@ -79,7 +79,7 @@ NRDIS (4/21/1975); LHD (2/15/1985)
 </blockquote>
 |-
 |
-<blockquote>'''Roof: Asphalt shingle'''
+<blockquote>'''Roof: Asphalt [[Category:Roof:Asphalt]] shingle'''
 </blockquote>
 |-
 | '''Outbuildings/Secondary Structures:''' None
@@ -153,7 +153,7 @@ Sanborn Insurance Atlas, 1903, 1936.
 
 ''<span class="underline">Unpublished Sources</span>''
 
-''Herzan, J. &amp; B. R. Pfeiffer. “MDF.M – Hillside Avenue Historic District,” Massachusetts Historical Commission Area Inventory Form. For the City of Medford, May, 1875.''
+''Herzan, J. &amp; B. R. Pfeiffer. “MDF.M – Hillside Avenue Historic District [[Category:Hillside Avenue Historic District]],” Massachusetts Historical Commission Area Inventory Form. For the City of Medford, May, 1875.''
 
 [[File:media/image3.png|573x381px]]
 

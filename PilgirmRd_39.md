@@ -45,16 +45,16 @@ LHD 2002
 {|
 | '''Town/City:''' Medford
 |-
-| '''Place:''' Medford Square
+| '''Place:''' Medford Square [[Category:Medford Square]]
 |-
 | '''Address:''' 39 Pilgrim Road
 |-
 | '''Historic Name:''' Joseph J. Maggiore Jr. House
 |-
-| '''Uses:''' '''Present: Single-family Residential'''
+| '''Uses:''' '''Present: Single-family Residential [[Category:Single-family Residential]]'''
 |-
 |
-<blockquote>'''Original: Single-family Residential'''
+<blockquote>'''Original: Single-family Residential [[Category:Single-family Residential]]'''
 </blockquote>
 |-
 | '''Date of''' '''Construction:''' 1989
@@ -76,7 +76,7 @@ LHD 2002
 </blockquote>
 |-
 |
-<blockquote>'''Roof: Asphalt shingle'''
+<blockquote>'''Roof: Asphalt [[Category:Roof:Asphalt]] shingle'''
 </blockquote>
 |-
 | '''Outbuildings/Secondary Structures:''' None
@@ -89,7 +89,7 @@ LHD 2002
 |-
 | '''Acreage:''' 0.19 A
 |-
-| '''Setting: In a densely-settled residential neighborhood developed during the 1920s and 1930s. Most neighboring houses are smaller Colonial Revival and Tudor single-family houses.'''
+| '''Setting: In a densely-settled residential neighborhood developed during the 1920s and 1930s. Most neighboring houses are smaller Colonial Revival [[Category:Colonial Revival]] and Tudor single-family houses.'''
 |}
 
  Recommended for listing in the National Register of Historic Places.
@@ -102,7 +102,7 @@ LHD 2002
 
 ''Describe architectural features. Evaluate the characteristics of this building in terms of other buildings within the community.''
 
-''The Joseph J. Maggiore Jr. House and its two neighbors to the east stand out in a neighborhood of smaller, 1920s and 1930s Colonial Revival and Tudor style houses. Employing an array of projecting gables and round-headed windows, the house is an early example of the suburban type designated ‘millennium mansion’ in McAlester’s new edition of A Field Guide to American Houses.''<ref>(Knopf, 2013) pp. 707-715.</ref> ''The most prominent feature on the house is the garage, a hallmark of the building’s late 20<sup>th</sup> century construction date. Like most modern houses, the building sits on a poured concrete foundation, is covered in vinyl clapboard siding, and has an asphalt shingle roof. The one-and-a-half story side-gable house has clipped gable or ‘jerkinhead’ ends and several projections that give it some visual interest. The main entry is roughly centered on the house and is recessed a few feet into the main façade, creating an entry porch. The entry door is to the left with a set of paired casement windows to the right. To the right of the recessed entry is the garage, a two-story hipped-roof section that projects out in front of the main body of the house. The single-bay, two-car garage is set at the basement level, with windowless living space above. To the east of the entry is a shallow projecting cross gable. On the main façade of the cross gable is a pair of casement windows topped by a segmental arched window, signifying the possible location of a living room.''
+''The Joseph J. Maggiore Jr. House and its two neighbors to the east stand out in a neighborhood of smaller, 1920s and 1930s Colonial Revival [[Category:Colonial Revival]] and Tudor style houses. Employing an array of projecting gables and round-headed windows, the house is an early example of the suburban type designated ‘millennium mansion’ in McAlester’s new edition of A Field Guide to American Houses.''<ref>(Knopf, 2013) pp. 707-715.</ref> ''The most prominent feature on the house is the garage, a hallmark of the building’s late 20<sup>th</sup> century construction date. Like most modern houses, the building sits on a poured concrete foundation, is covered in vinyl clapboard siding, and has an asphalt shingle roof. The one-and-a-half story side-gable house has clipped gable or ‘jerkinhead’ ends and several projections that give it some visual interest. The main entry is roughly centered on the house and is recessed a few feet into the main façade, creating an entry porch. The entry door is to the left with a set of paired casement windows to the right. To the right of the recessed entry is the garage, a two-story hipped-roof section that projects out in front of the main body of the house. The single-bay, two-car garage is set at the basement level, with windowless living space above. To the east of the entry is a shallow projecting cross gable. On the main façade of the cross gable is a pair of casement windows topped by a segmental arched window, signifying the possible location of a living room.''
 
 ''Covering the west two-thirds of the roof, over the main entry and garage, is a large hip-roofed dormer. Two wall gable windows on the main façade of the dormer suggest this hip-roofed space provides additional room for the building’s bedrooms. The gabled windows are paired casement windows, like the ones on the first floor. They are topped by segmental arched louvered vents that do not span the whole width of the windows.''
 
@@ -118,7 +118,7 @@ In 1984, the group sold their shares in the undeveloped Lot B to Frank J. and Ch
 
 The Scuderis sold the lot of the Maggiore House to Joseph J. Maggiore, Jr. and his wife Theresa M. in 1989. The Maggiores are the current owners of the property.
 
-''Even though it was recently constructed, the Joseph J. Maggiore Jr. House is part of the Hillside Avenue Historic District because it was built on land included in the district. The district was listed in the National Register of Historic Places on April 21, 1975 and was made a local historic district on February 15, 1985. This property was included in the expansion of the Hillside LHD in 2002.''
+''Even though it was recently constructed, the Joseph J. Maggiore Jr. House is part of the Hillside Avenue Historic District [[Category:Hillside Avenue Historic District]] because it was built on land included in the district. The district was listed in the National Register of Historic Places on April 21, 1975 and was made a local historic district on February 15, 1985. This property was included in the expansion of the Hillside LHD in 2002.''
 
 '''BIBLIOGRAPHY and/or REFERENCES'''
 

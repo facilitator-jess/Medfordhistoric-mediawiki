@@ -45,23 +45,23 @@ NRDIS (4/21/1975); LHD (2/15/1985)
 {|
 | '''Town/City:''' Medford
 |-
-| '''Place:''' Medford Square
+| '''Place:''' Medford Square [[Category:Medford Square]]
 |-
 | '''Address:''' 37 Grandview Avenue
 |-
 | '''Historic Name:''' Gianelli-Milona House
 |-
-| '''Uses:''' '''Present: Single-family Residential'''
+| '''Uses:''' '''Present: Single-family Residential [[Category:Single-family Residential]]'''
 |-
 |
-<blockquote>'''Original: Single-family Residential'''
+<blockquote>'''Original: Single-family Residential [[Category:Single-family Residential]]'''
 </blockquote>
 |-
 | '''Date of''' '''Construction:''' 1961
 |-
 | '''Source:''' Deeds
 |-
-| '''Style/Form:''' Colonial Revival/Split-level
+| '''Style/Form:''' Colonial Revival [[Category:Colonial Revival]]/Split-level
 |-
 | '''Architect/Builder:''' Dingolo Construction, Inc.
 |-
@@ -76,7 +76,7 @@ NRDIS (4/21/1975); LHD (2/15/1985)
 </blockquote>
 |-
 |
-<blockquote>'''Roof: Asphalt shingle'''
+<blockquote>'''Roof: Asphalt [[Category:Roof:Asphalt]] shingle'''
 </blockquote>
 |-
 | '''Outbuildings/Secondary Structures:''' None
@@ -102,9 +102,9 @@ NRDIS (4/21/1975); LHD (2/15/1985)
 
 ''Describe architectural features. Evaluate the characteristics of this building in terms of other buildings within the community.''
 
-''The'' Gianelli-Milona House ''is a variation of the split-level house built in 1961 that stands out in a neighborhood of elaborate Queene Anne [[Category:Shingle Style/Queen Anne]] and Colonial Revival style houses from the 1890s. In most split levels, the house is composed of two blocks, a single-story section which includes the entry and the primary public rooms, with a two-story section that is adjacent but offset vertically so that the bedrooms are found half a floor up, and the informal and service space, and sometimes a garage, are found half a story down. This example employs offset stories but resembles a Garrison Colonial with a flanking story-and-a-half wing. The east (right) half of the'' Gianelli-Milona House ''is a full two stories, while the west (left) half is a story and a half: a window in the basement on the main façade suggests there is finished living space at that level. The double-pile side-gable house sits on a poured concrete foundation and has an asphalt shingle roof. Most of the house is covered in vinyl clapboard siding, except for the main façade of the two-story eastern section, which is covered in patterned wood shingle. A rear single-story, gabled wing appears to have been added to the building more recently.''
+''The'' Gianelli-Milona House ''is a variation of the split-level house built in 1961 that stands out in a neighborhood of elaborate Queene Anne [[Category:Shingle Style/Queen Anne]] and Colonial Revival [[Category:Colonial Revival]] style houses from the 1890s. In most split levels, the house is composed of two blocks, a single-story section which includes the entry and the primary public rooms, with a two-story section that is adjacent but offset vertically so that the bedrooms are found half a floor up, and the informal and service space, and sometimes a garage, are found half a story down. This example employs offset stories but resembles a Garrison Colonial with a flanking story-and-a-half wing. The east (right) half of the'' Gianelli-Milona House ''is a full two stories, while the west (left) half is a story and a half: a window in the basement on the main façade suggests there is finished living space at that level. The double-pile side-gable house sits on a poured concrete foundation and has an asphalt shingle roof. Most of the house is covered in vinyl clapboard siding, except for the main façade of the two-story eastern section, which is covered in patterned wood shingle. A rear single-story, gabled wing appears to have been added to the building more recently.''
 
-''On the first floor of the two-story eastern section is the main entry with a single-bay, single-car garage to the right. The entry is a simple modern door and is framed by full-height sidelights. The second story of this section slightly overhangs the first in a “jetty” evocative of the Colonial Revival style popular at the time of its construction. Two windows are placed directly under the cornice line on the second story; they are one-over-one sash, with muntins giving the appearance of horizontally-split two-over-two sash. There are four similar windows on the east elevation, showing the building’s double-pile depth. The main façade of the western story-and-a-half section of the house is highlighted by a centered oriel window composed of four casement lights sheltered by a ribbed metal awning. An exterior brick chimney is located on the gable end, placed slightly in front of the ridgeline. A black “M” was likely placed on the chimney by the current owners, the Milonas.''
+''On the first floor of the two-story eastern section is the main entry with a single-bay, single-car garage to the right. The entry is a simple modern door and is framed by full-height sidelights. The second story of this section slightly overhangs the first in a “jetty” evocative of the Colonial Revival [[Category:Colonial Revival]] style popular at the time of its construction. Two windows are placed directly under the cornice line on the second story; they are one-over-one sash, with muntins giving the appearance of horizontally-split two-over-two sash. There are four similar windows on the east elevation, showing the building’s double-pile depth. The main façade of the western story-and-a-half section of the house is highlighted by a centered oriel window composed of four casement lights sheltered by a ribbed metal awning. An exterior brick chimney is located on the gable end, placed slightly in front of the ridgeline. A black “M” was likely placed on the chimney by the current owners, the Milonas.''
 
 ''The interior plan of this split-level house, a type which was exceptionally popular nationally during the decades of the 1950s through 1980s, is revealed through its entrance and fenestration. The main entrance of this example is a variation of the general pattern- as the entry is located in the two-story section; it also has the raised basement under the lower section. This suggests the location of a basement ‘rec’ or ‘playroom,’ which might more commonly be found in the ground level of the larger volume. These houses became popular for the efficiency of their plans combined with a preservation of privacy: entertaining spaces, including the living, dining and kitchen areas were located in the lower volume, while bedrooms and bathrooms were separated by another half story stair above secondary spaces, often the garage. The location of the garage in the ground level of the façade under the bedroom wing was an innovation of the type that had a profound influence on subsequent popular house designs.''
 

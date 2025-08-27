@@ -48,7 +48,7 @@ NRDIS (4/21/1975); LHD (2/15/1985)
 |
 '''Place:''' ''(neighborhood or village)'':
 
-Medford Square
+Medford Square [[Category:Medford Square]]
 |-
 | '''Address:''' 35 Hillside Ave
 |-
@@ -79,7 +79,7 @@ Medford Square
 </blockquote>
 |-
 |
-<blockquote>'''Roof: Asphalt'''
+<blockquote>'''Roof: Asphalt [[Category:Roof:Asphalt]]'''
 </blockquote>
 |-
 | '''Outbuildings/Secondary Structures:'''
@@ -108,7 +108,7 @@ Recommended for listing in the National Register of Historic Places.
 
 ''Describe architectural features. Evaluate the characteristics of this building in terms of other buildings within the community.''
 
-''Situated at the head of Hillside Avenue on a lot of high ground overlooking the Mystic River and the High Street commercial corridor, the John W.'' Hastings H''ouse is a highly developed example of the Shingle Style and a prominent landmark in the neighborhood. The Shingle Style is thought to be a synthesis of the British Queene Anne [[Category:Shingle Style/Queene Anne [[Category:Shingle Style/Queen Anne]]]] and American Colonial Revival movements, with a strong emphasis on picturesque massing, horizontality, and prominent use of its namesake façade material. The style developed in the late 1870s is thought to have reached its full maturity in the early 1880s, placing this c. 1881-1882 house among the earlier examples of this style. Indeed, this date makes it contemporary with seminal regional and national examples of the style, including the Stoughton House at Cambridge and the Isaac Bell house at Newport, although this house shows more influence of the slightly more established Queene Anne [[Category:Shingle Style/Queene Anne [[Category:Shingle Style/Queen Anne]]]] style than either of those two examples. Nonetheless, its early date of construction and sophisticated massing and ornamental schemes suggests the work of an architect engaged in the latest architectural fashion. The identity of such an architect has not yet been determined. The house was the first in a group of high-style houses in the Queene Anne [[Category:Shingle Style/Queen Anne]], Shingle, and Colonial Revival styles on Hillside and Grandview Avenues.''
+''Situated at the head of Hillside Avenue on a lot of high ground overlooking the Mystic River and the High Street commercial corridor, the John W.'' Hastings H''ouse is a highly developed example of the Shingle Style and a prominent landmark in the neighborhood. The Shingle Style is thought to be a synthesis of the British Queene Anne [[Category:Shingle Style/Queene Anne [[Category:Shingle Style/Queen Anne]]]] and American Colonial Revival [[Category:Colonial Revival]] movements, with a strong emphasis on picturesque massing, horizontality, and prominent use of its namesake façade material. The style developed in the late 1870s is thought to have reached its full maturity in the early 1880s, placing this c. 1881-1882 house among the earlier examples of this style. Indeed, this date makes it contemporary with seminal regional and national examples of the style, including the Stoughton House at Cambridge and the Isaac Bell house at Newport, although this house shows more influence of the slightly more established Queene Anne [[Category:Shingle Style/Queene Anne [[Category:Shingle Style/Queen Anne]]]] style than either of those two examples. Nonetheless, its early date of construction and sophisticated massing and ornamental schemes suggests the work of an architect engaged in the latest architectural fashion. The identity of such an architect has not yet been determined. The house was the first in a group of high-style houses in the Queene Anne [[Category:Shingle Style/Queen Anne]], Shingle, and Colonial Revival [[Category:Colonial Revival]] styles on Hillside and Grandview Avenues.''
 
 ''Rising from a foundation of pink granite in a random ashlar pattern, the asymmetry and picturesque massing of the façade belies the building’s nearly unbroken rectangular footprint. The roof is side gabled, with a shallow pitch on the western third of the house, and a steeper pitch on the remaining section. These roofs slope down to form a saltbox shape on the side and rear elevations. The roofs on the side and rear elevations contain a number of apparently later dormer additions. On the front two broad gables, grouped in the eastern third of the building, break the roofline. This compound roof form, here in an M pattern, is common to the Queene Anne [[Category:Shingle Style/Queen Anne]] style. The gables are lit by 8/8 windows on the left hand side, and a large flatted arch on the right. Two large brick chimneys with articulated pots break the roofline. A small addition, one and one-half stories high with a roofline lower than the main body of the house, extends from the eastern elevation. This was added after 1976, most likely as a result of the building’s 1986 condominium conversion.''
 
